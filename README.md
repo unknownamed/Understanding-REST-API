@@ -1,8 +1,6 @@
 <a id="project-overview-added"></a>
 
-[프로젝트 안내](#project-overview-added) · [기존 README 전체 내용](#original-readme-preserved)
-
-# Understanding REST API
+# REST API 학습 노트
 
 **REST의 제약 조건과 HTTP API 설계를 공부하며 정리한 학습 노트입니다.**
 
