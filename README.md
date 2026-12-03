@@ -30,6 +30,12 @@ Uniform Interface에는 자원 식별, 표현을 통한 자원 조작, 자기 �
 
 원본 시청 노트에는 당시 이해한 설명과 그림이 남아 있습니다. 개념을 다시 확인할 때는 논문의 정의와 함께 읽습니다.
 
+## 글 하나를 수정하는 요청으로 읽는 REST
+
+게시글 `/posts/7/`을 예로 들면, 주소는 대상 자원을 가리키고 `GET`과 `PATCH`는 각각 읽기와 부분 수정을 나타냅니다. 한 글을 조회하는 데 성공한 경우, 입력 검증에서 실패한 경우, 이미 삭제한 ID를 찾는 경우는 호출한 클라이언트가 서로 다르게 처리해야 합니다. 같은 JSON 형식을 쓰더라도 응답 상태와 표현에 담긴 정보가 중요한 이유입니다.
+
+이 노트의 주제인 **균일한 인터페이스**를 살펴보려면 한 단계 더 질문할 수 있습니다. 응답을 받은 클라이언트가 다음에 가능한 동작을 표현 속 링크나 제어 정보에서 발견할 수 있는지, 아니면 모든 경로를 사전에 알고 있어야 하는지입니다. 구현 실습의 CRUD 예시는 주소·메서드·응답을 읽는 데 쓰고, REST 제약의 의미는 강연 노트와 원전에서 확인할 수 있습니다. [강연 학습 기록](LEARNING-NOTES.md) · [실제 게시글 요청 처리](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework/blob/main/blog/views.py)
+
 ## 관련 구현 실습
 
 - [Django REST Framework APIView](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework)
